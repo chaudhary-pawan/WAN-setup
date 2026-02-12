@@ -126,3 +126,52 @@ Check disk usage:
 du -h /content | sort -rh |
 ```
 
+⚡ Performance Tips
+
+Use FP16 only.
+
+Always enable CPU offloading on T4.
+
+Keep num_frames small (8–16) for stability.
+
+Restart runtime if memory errors appear.
+
+❗ Common Issues
+CUDA Out Of Memory
+
+Reduce:
+
+Number of frames
+
+Resolution
+
+Guidance scale
+
+Model Not Loading
+
+Make sure you use:
+
+WanPipeline
+
+and not DiffusionPipeline.
+
+📌 Notes
+
+Colab sessions are temporary; models must be re-downloaded after runtime reset.
+
+WAN 14B is not supported on free or T4 runtimes.
+
+📄 License
+
+Follow original WAN AI model licensing from the ModelScope repository.
+
+⭐ Acknowledgements
+
+Wan AI Team
+
+Diffusers Library
+
+ModelScope
+
+Happy Generating 🎬✨
+
